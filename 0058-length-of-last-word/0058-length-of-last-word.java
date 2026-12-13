@@ -1,13 +1,7 @@
 class Solution {
-  public int lengthOfLastWord(String s) {
-    int i = s.length() - 1;
-
-    while (i >= 0 && s.charAt(i) == ' ')
-      --i;
-    final int lastIndex = i;
-    while (i >= 0 && s.charAt(i) != ' ')
-      --i;
-
-    return lastIndex - i;
-  }
+    public int lengthOfLastWord(String s) {
+        String[] res = s.split("[\\s]+");
+String s2 = res[res.length-1];
+return s2.length();
+    }
 }
